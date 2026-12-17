@@ -33,7 +33,7 @@ fi
 if gh repo view "${OWNER}/${REPO_NAME}" >/dev/null 2>&1; then
   echo "Repository ${OWNER}/${REPO_NAME} already exists."
 else
-  gh repo create "$REPO_NAME" --public --source="$SITE_DIR" --remote=origin
+  gh repo create "$REPO_NAME" --public
 fi
 
 git push -u origin "$BRANCH"
